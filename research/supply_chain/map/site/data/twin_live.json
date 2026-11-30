@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-27 12:41",
- "last_us_session": "2026-11-25",
+ "updated_utc": "2026-11-30 12:41",
+ "last_us_session": "2026-11-27",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -25,141 +25,145 @@
   "closed": 0
  },
  "control": {
-  "closed": 0
+  "closed": 1,
+  "mean_net_pct": -6.67,
+  "won_pct": 0.0,
+  "t": null,
+  "sum_usd": -667,
+  "vs_spy_pct": -2.81
  },
- "pending": [
+ "pending": [],
+ "recent": [
   {
    "leader": "SMIC",
-   "leader_t": "0981.HK",
    "city": "הונג קונג",
    "leader_date": "2026-11-27",
    "jump": 14.3,
-   "z": 4.32,
    "twin": "GlobalFoundries",
    "twin_t": "GFS",
    "seg": "foundry",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": 3.04,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "SMIC",
-   "leader_t": "0981.HK",
    "city": "הונג קונג",
    "leader_date": "2026-11-27",
    "jump": 14.3,
-   "z": 4.32,
    "twin": "Tower Semiconductor",
    "twin_t": "TSEM",
    "seg": "foundry",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": 5.96,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "Infosys",
-   "leader_t": "INFY.NS",
    "city": "מומבאי",
    "leader_date": "2026-11-26",
    "jump": 4.4,
-   "z": 2.34,
    "twin": "Accenture",
    "twin_t": "ACN",
    "seg": "it-services",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": -0.2,
+   "bought": true,
+   "why": null
   },
   {
    "leader": "Infosys",
-   "leader_t": "INFY.NS",
    "city": "מומבאי",
    "leader_date": "2026-11-26",
    "jump": 4.4,
-   "z": 2.34,
    "twin": "IBM",
    "twin_t": "IBM",
    "seg": "it-services",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": 0.88,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "Infosys",
-   "leader_t": "INFY.NS",
    "city": "מומבאי",
    "leader_date": "2026-11-26",
    "jump": 4.4,
-   "z": 2.34,
    "twin": "Cognizant",
    "twin_t": "CTSH",
    "seg": "it-services",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": 0.3,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "Lynas Rare Earths",
-   "leader_t": "LYC.AX",
    "city": "סידני",
    "leader_date": "2026-11-26",
    "jump": 7.1,
-   "z": 2.16,
    "twin": "MP Materials",
    "twin_t": "MP",
    "seg": "rare-earths",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": 3.67,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "Lasertec",
-   "leader_t": "6920.T",
    "city": "טוקיו",
    "leader_date": "2026-11-27",
    "jump": 7.9,
-   "z": 2.05,
    "twin": "KLA",
    "twin_t": "KLAC",
    "seg": "process-control",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": 3.91,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "Lasertec",
-   "leader_t": "6920.T",
    "city": "טוקיו",
    "leader_date": "2026-11-27",
    "jump": 7.9,
-   "z": 2.05,
    "twin": "Onto Innovation",
    "twin_t": "ONTO",
    "seg": "process-control",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": 4.56,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "Lasertec",
-   "leader_t": "6920.T",
    "city": "טוקיו",
    "leader_date": "2026-11-27",
    "jump": 7.9,
-   "z": 2.05,
    "twin": "Nova",
    "twin_t": "NVMI",
    "seg": "process-control",
-   "us": true,
-   "holding": false
+   "entry": "2026-11-27",
+   "gap": 3.89,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "Lasertec",
-   "leader_t": "6920.T",
    "city": "טוקיו",
    "leader_date": "2026-11-27",
    "jump": 7.9,
-   "z": 2.05,
    "twin": "Camtek",
    "twin_t": "CAMT",
    "seg": "process-control",
-   "us": true,
-   "holding": false
-  }
- ],
- "recent": [
+   "entry": "2026-11-27",
+   "gap": 3.86,
+   "bought": false,
+   "why": "opened_up"
+  },
   {
    "leader": "Takeda",
    "city": "טוקיו",
@@ -185,136 +189,6 @@
    "gap": 0.47,
    "bought": false,
    "why": "opened_up"
-  },
-  {
-   "leader": "Takeda",
-   "city": "טוקיו",
-   "leader_date": "2026-11-25",
-   "jump": 7.1,
-   "twin": "Johnson & Johnson",
-   "twin_t": "JNJ",
-   "seg": "pharma",
-   "entry": "2026-11-25",
-   "gap": 0.67,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "Takeda",
-   "city": "טוקיו",
-   "leader_date": "2026-11-25",
-   "jump": 7.1,
-   "twin": "AbbVie",
-   "twin_t": "ABBV",
-   "seg": "pharma",
-   "entry": "2026-11-25",
-   "gap": 0.62,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "Takeda",
-   "city": "טוקיו",
-   "leader_date": "2026-11-25",
-   "jump": 7.1,
-   "twin": "Bristol Myers Squibb",
-   "twin_t": "BMY",
-   "seg": "pharma",
-   "entry": "2026-11-25",
-   "gap": 0.37,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "Nippon Steel",
-   "city": "טוקיו",
-   "leader_date": "2026-11-25",
-   "jump": 4.2,
-   "twin": "Nucor",
-   "twin_t": "NUE",
-   "seg": "steel",
-   "entry": "2026-11-25",
-   "gap": -1.82,
-   "bought": true,
-   "why": null
-  },
-  {
-   "leader": "Advantest",
-   "city": "טוקיו",
-   "leader_date": "2026-11-24",
-   "jump": 8.5,
-   "twin": "Teradyne",
-   "twin_t": "TER",
-   "seg": "test-equipment",
-   "entry": "2026-11-24",
-   "gap": -4.5,
-   "bought": true,
-   "why": null
-  },
-  {
-   "leader": "Advantest",
-   "city": "טוקיו",
-   "leader_date": "2026-11-24",
-   "jump": 8.5,
-   "twin": "FormFactor",
-   "twin_t": "FORM",
-   "seg": "test-equipment",
-   "entry": "2026-11-24",
-   "gap": -5.04,
-   "bought": true,
-   "why": null
-  },
-  {
-   "leader": "Delta Electronics",
-   "city": "טייוואן",
-   "leader_date": "2026-11-23",
-   "jump": 7.8,
-   "twin": "Vertiv",
-   "twin_t": "VRT",
-   "seg": "power-cooling",
-   "entry": "2026-11-23",
-   "gap": 19.92,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "MediaTek",
-   "city": "טייוואן",
-   "leader_date": "2026-11-23",
-   "jump": 7.8,
-   "twin": "Qualcomm",
-   "twin_t": "QCOM",
-   "seg": "fabless",
-   "entry": "2026-11-23",
-   "gap": 10.0,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "MediaTek",
-   "city": "טייוואן",
-   "leader_date": "2026-11-23",
-   "jump": 7.8,
-   "twin": "Marvell",
-   "twin_t": "MRVL",
-   "seg": "fabless",
-   "entry": "2026-11-23",
-   "gap": 19.37,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "UMC",
-   "city": "טייוואן",
-   "leader_date": "2026-11-23",
-   "jump": 7.8,
-   "twin": "GlobalFoundries",
-   "twin_t": "GFS",
-   "seg": "foundry",
-   "entry": "2026-11-23",
-   "gap": 10.83,
-   "bought": false,
-   "why": "opened_up"
   }
  ],
  "open": [
@@ -324,8 +198,8 @@
    "leader": "Advantest",
    "city": "טוקיו",
    "entry": "2026-11-24",
-   "days": 2,
-   "net_pct": -5.04
+   "days": 3,
+   "net_pct": -0.28
   },
   {
    "twin_t": "FORM",
@@ -333,8 +207,8 @@
    "leader": "Advantest",
    "city": "טוקיו",
    "entry": "2026-11-24",
-   "days": 2,
-   "net_pct": -6.85
+   "days": 3,
+   "net_pct": -4.3
   },
   {
    "twin_t": "NUE",
@@ -342,8 +216,17 @@
    "leader": "Nippon Steel",
    "city": "טוקיו",
    "entry": "2026-11-25",
+   "days": 2,
+   "net_pct": 5.24
+  },
+  {
+   "twin_t": "ACN",
+   "twin": "Accenture",
+   "leader": "Infosys",
+   "city": "מומבאי",
+   "entry": "2026-11-27",
    "days": 1,
-   "net_pct": 1.89
+   "net_pct": 0.76
   }
  ],
  "closed": []
