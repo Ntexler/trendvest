@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 12:41",
- "last_us_session": "2026-11-30",
+ "updated_utc": "2026-12-04 12:41",
+ "last_us_session": "2026-12-03",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -25,29 +25,67 @@
   "closed": 0
  },
  "control": {
-  "closed": 2,
-  "mean_net_pct": -4.34,
-  "won_pct": 0.0,
-  "t": null,
-  "sum_usd": -868,
-  "vs_spy_pct": -1.63
+  "closed": 13,
+  "mean_net_pct": 2.89,
+  "won_pct": 76.9,
+  "t": 1.73,
+  "sum_usd": 3756,
+  "vs_spy_pct": 1.65
  },
- "pending": [
+ "pending": [],
+ "recent": [
+  {
+   "leader": "Delta Electronics",
+   "city": "טייוואן",
+   "leader_date": "2026-12-03",
+   "jump": 7.9,
+   "twin": "Vertiv",
+   "twin_t": "VRT",
+   "seg": "power-cooling",
+   "entry": "2026-12-03",
+   "gap": 1.21,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "leader_date": "2026-12-02",
+   "jump": 2.0,
+   "twin": "GlobalFoundries",
+   "twin_t": "GFS",
+   "seg": "foundry",
+   "entry": "2026-12-02",
+   "gap": -1.52,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "leader_date": "2026-12-02",
+   "jump": 2.0,
+   "twin": "Tower Semiconductor",
+   "twin_t": "TSEM",
+   "seg": "foundry",
+   "entry": "2026-12-02",
+   "gap": -3.78,
+   "bought": true,
+   "why": null
+  },
   {
    "leader": "China Northern Rare Earth",
-   "leader_t": "600111.SS",
    "city": "שנגחאי",
    "leader_date": "2026-12-01",
    "jump": 10.6,
-   "z": 4.18,
    "twin": "MP Materials",
    "twin_t": "MP",
    "seg": "rare-earths",
-   "us": true,
-   "holding": false
-  }
- ],
- "recent": [
+   "entry": "2026-12-01",
+   "gap": 2.8,
+   "bought": false,
+   "why": "opened_up"
+  },
   {
    "leader": "SMIC",
    "city": "הונג קונג",
@@ -151,58 +189,6 @@
    "gap": 4.56,
    "bought": false,
    "why": "opened_up"
-  },
-  {
-   "leader": "Lasertec",
-   "city": "טוקיו",
-   "leader_date": "2026-11-27",
-   "jump": 7.9,
-   "twin": "Nova",
-   "twin_t": "NVMI",
-   "seg": "process-control",
-   "entry": "2026-11-27",
-   "gap": 3.89,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "Lasertec",
-   "city": "טוקיו",
-   "leader_date": "2026-11-27",
-   "jump": 7.9,
-   "twin": "Camtek",
-   "twin_t": "CAMT",
-   "seg": "process-control",
-   "entry": "2026-11-27",
-   "gap": 3.86,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "Takeda",
-   "city": "טוקיו",
-   "leader_date": "2026-11-25",
-   "jump": 7.1,
-   "twin": "Pfizer",
-   "twin_t": "PFE",
-   "seg": "pharma",
-   "entry": "2026-11-25",
-   "gap": 0.53,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "Takeda",
-   "city": "טוקיו",
-   "leader_date": "2026-11-25",
-   "jump": 7.1,
-   "twin": "Merck & Co",
-   "twin_t": "MRK",
-   "seg": "pharma",
-   "entry": "2026-11-25",
-   "gap": 0.47,
-   "bought": false,
-   "why": "opened_up"
   }
  ],
  "open": [
@@ -212,8 +198,8 @@
    "leader": "Advantest",
    "city": "טוקיו",
    "entry": "2026-11-24",
-   "days": 4,
-   "net_pct": 5.75
+   "days": 7,
+   "net_pct": 13.71
   },
   {
    "twin_t": "FORM",
@@ -221,8 +207,8 @@
    "leader": "Advantest",
    "city": "טוקיו",
    "entry": "2026-11-24",
-   "days": 4,
-   "net_pct": 3.56
+   "days": 7,
+   "net_pct": 11.04
   },
   {
    "twin_t": "NUE",
@@ -230,8 +216,8 @@
    "leader": "Nippon Steel",
    "city": "טוקיו",
    "entry": "2026-11-25",
-   "days": 3,
-   "net_pct": 6.02
+   "days": 6,
+   "net_pct": 7.37
   },
   {
    "twin_t": "ACN",
@@ -239,8 +225,26 @@
    "leader": "Infosys",
    "city": "מומבאי",
    "entry": "2026-11-27",
+   "days": 5,
+   "net_pct": 4.01
+  },
+  {
+   "twin_t": "GFS",
+   "twin": "GlobalFoundries",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
    "days": 2,
-   "net_pct": -0.7
+   "net_pct": 3.1
+  },
+  {
+   "twin_t": "TSEM",
+   "twin": "Tower Semiconductor",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "days": 2,
+   "net_pct": 1.33
   }
  ],
  "closed": []
