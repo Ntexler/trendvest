@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 12:41",
- "last_us_session": "2026-12-03",
+ "updated_utc": "2026-12-07 12:41",
+ "last_us_session": "2026-12-04",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -25,12 +25,12 @@
   "closed": 0
  },
  "control": {
-  "closed": 13,
-  "mean_net_pct": 2.89,
-  "won_pct": 76.9,
-  "t": 1.73,
-  "sum_usd": 3756,
-  "vs_spy_pct": 1.65
+  "closed": 48,
+  "mean_net_pct": 1.61,
+  "won_pct": 62.5,
+  "t": 1.91,
+  "sum_usd": 7745,
+  "vs_spy_pct": 2.74
  },
  "pending": [],
  "recent": [
@@ -198,8 +198,8 @@
    "leader": "Advantest",
    "city": "טוקיו",
    "entry": "2026-11-24",
-   "days": 7,
-   "net_pct": 13.71
+   "days": 8,
+   "net_pct": 4.96
   },
   {
    "twin_t": "FORM",
@@ -207,8 +207,8 @@
    "leader": "Advantest",
    "city": "טוקיו",
    "entry": "2026-11-24",
-   "days": 7,
-   "net_pct": 11.04
+   "days": 8,
+   "net_pct": 2.15
   },
   {
    "twin_t": "NUE",
@@ -216,8 +216,8 @@
    "leader": "Nippon Steel",
    "city": "טוקיו",
    "entry": "2026-11-25",
-   "days": 6,
-   "net_pct": 7.37
+   "days": 7,
+   "net_pct": 11.9
   },
   {
    "twin_t": "ACN",
@@ -225,8 +225,8 @@
    "leader": "Infosys",
    "city": "מומבאי",
    "entry": "2026-11-27",
-   "days": 5,
-   "net_pct": 4.01
+   "days": 6,
+   "net_pct": 6.89
   },
   {
    "twin_t": "GFS",
@@ -234,8 +234,8 @@
    "leader": "TSMC",
    "city": "טייוואן",
    "entry": "2026-12-02",
-   "days": 2,
-   "net_pct": 3.1
+   "days": 3,
+   "net_pct": -3.26
   },
   {
    "twin_t": "TSEM",
@@ -243,8 +243,8 @@
    "leader": "TSMC",
    "city": "טייוואן",
    "entry": "2026-12-02",
-   "days": 2,
-   "net_pct": 1.33
+   "days": 3,
+   "net_pct": -7.2
   }
  ],
  "closed": []
