@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 12:40",
- "last_us_session": "2026-12-07",
+ "updated_utc": "2026-12-09 12:40",
+ "last_us_session": "2026-12-08",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -22,15 +22,20 @@
   "עמלות, מרווח ומסי בורסה כמו במחקר. התוצאה נמדדת מעבר לתשואה הרגילה של המניה ל־10 ימים (קבועה מיום הנעילה)."
  ],
  "experiment": {
-  "closed": 0
+  "closed": 2,
+  "mean_net_pct": -2.05,
+  "won_pct": 0.0,
+  "t": null,
+  "sum_usd": -411,
+  "vs_spy_pct": -2.22
  },
  "control": {
-  "closed": 54,
-  "mean_net_pct": 1.45,
-  "won_pct": 61.1,
-  "t": 1.73,
-  "sum_usd": 7836,
-  "vs_spy_pct": 2.44
+  "closed": 61,
+  "mean_net_pct": 1.29,
+  "won_pct": 59.0,
+  "t": 1.63,
+  "sum_usd": 7874,
+  "vs_spy_pct": 2.41
  },
  "pending": [],
  "recent": [
@@ -193,31 +198,13 @@
  ],
  "open": [
   {
-   "twin_t": "TER",
-   "twin": "Teradyne",
-   "leader": "Advantest",
-   "city": "טוקיו",
-   "entry": "2026-11-24",
-   "days": 9,
-   "net_pct": -1.31
-  },
-  {
-   "twin_t": "FORM",
-   "twin": "FormFactor",
-   "leader": "Advantest",
-   "city": "טוקיו",
-   "entry": "2026-11-24",
-   "days": 9,
-   "net_pct": -2.3
-  },
-  {
    "twin_t": "NUE",
    "twin": "Nucor",
    "leader": "Nippon Steel",
    "city": "טוקיו",
    "entry": "2026-11-25",
-   "days": 8,
-   "net_pct": 8.68
+   "days": 9,
+   "net_pct": 7.43
   },
   {
    "twin_t": "ACN",
@@ -225,8 +212,8 @@
    "leader": "Infosys",
    "city": "מומבאי",
    "entry": "2026-11-27",
-   "days": 7,
-   "net_pct": 3.27
+   "days": 8,
+   "net_pct": 4.93
   },
   {
    "twin_t": "GFS",
@@ -234,8 +221,8 @@
    "leader": "TSMC",
    "city": "טייוואן",
    "entry": "2026-12-02",
-   "days": 4,
-   "net_pct": -8.79
+   "days": 5,
+   "net_pct": -6.55
   },
   {
    "twin_t": "TSEM",
@@ -243,9 +230,28 @@
    "leader": "TSMC",
    "city": "טייוואן",
    "entry": "2026-12-02",
-   "days": 4,
-   "net_pct": -14.04
+   "days": 5,
+   "net_pct": -13.2
   }
  ],
- "closed": []
+ "closed": [
+  {
+   "twin_t": "TER",
+   "twin": "Teradyne",
+   "leader": "Advantest",
+   "city": "טוקיו",
+   "entry": "2026-11-24",
+   "exit": "2026-12-08",
+   "net_pct": -1.69
+  },
+  {
+   "twin_t": "FORM",
+   "twin": "FormFactor",
+   "leader": "Advantest",
+   "city": "טוקיו",
+   "entry": "2026-11-24",
+   "exit": "2026-12-08",
+   "net_pct": -2.42
+  }
+ ]
 }
