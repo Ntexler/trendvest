@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 12:40",
- "last_us_session": "2026-12-08",
+ "updated_utc": "2026-12-10 12:40",
+ "last_us_session": "2026-12-09",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -22,22 +22,36 @@
   "עמלות, מרווח ומסי בורסה כמו במחקר. התוצאה נמדדת מעבר לתשואה הרגילה של המניה ל־10 ימים (קבועה מיום הנעילה)."
  ],
  "experiment": {
-  "closed": 2,
-  "mean_net_pct": -2.05,
-  "won_pct": 0.0,
-  "t": null,
-  "sum_usd": -411,
-  "vs_spy_pct": -2.22
+  "closed": 3,
+  "mean_net_pct": 1.37,
+  "won_pct": 33.3,
+  "t": 0.4,
+  "sum_usd": 411,
+  "vs_spy_pct": 0.61
  },
  "control": {
-  "closed": 61,
-  "mean_net_pct": 1.29,
-  "won_pct": 59.0,
-  "t": 1.63,
-  "sum_usd": 7874,
-  "vs_spy_pct": 2.41
+  "closed": 62,
+  "mean_net_pct": 1.4,
+  "won_pct": 59.7,
+  "t": 1.78,
+  "sum_usd": 8696,
+  "vs_spy_pct": 2.51
  },
- "pending": [],
+ "pending": [
+  {
+   "leader": "Lynas Rare Earths",
+   "leader_t": "LYC.AX",
+   "city": "סידני",
+   "leader_date": "2026-12-10",
+   "jump": 6.9,
+   "z": 2.11,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "us": true,
+   "holding": false
+  }
+ ],
  "recent": [
   {
    "leader": "Delta Electronics",
@@ -198,22 +212,13 @@
  ],
  "open": [
   {
-   "twin_t": "NUE",
-   "twin": "Nucor",
-   "leader": "Nippon Steel",
-   "city": "טוקיו",
-   "entry": "2026-11-25",
-   "days": 9,
-   "net_pct": 7.43
-  },
-  {
    "twin_t": "ACN",
    "twin": "Accenture",
    "leader": "Infosys",
    "city": "מומבאי",
    "entry": "2026-11-27",
-   "days": 8,
-   "net_pct": 4.93
+   "days": 9,
+   "net_pct": 1.49
   },
   {
    "twin_t": "GFS",
@@ -221,8 +226,8 @@
    "leader": "TSMC",
    "city": "טייוואן",
    "entry": "2026-12-02",
-   "days": 5,
-   "net_pct": -6.55
+   "days": 6,
+   "net_pct": -3.18
   },
   {
    "twin_t": "TSEM",
@@ -230,11 +235,20 @@
    "leader": "TSMC",
    "city": "טייוואן",
    "entry": "2026-12-02",
-   "days": 5,
-   "net_pct": -13.2
+   "days": 6,
+   "net_pct": -10.01
   }
  ],
  "closed": [
+  {
+   "twin_t": "NUE",
+   "twin": "Nucor",
+   "leader": "Nippon Steel",
+   "city": "טוקיו",
+   "entry": "2026-11-25",
+   "exit": "2026-12-09",
+   "net_pct": 8.22
+  },
   {
    "twin_t": "TER",
    "twin": "Teradyne",
