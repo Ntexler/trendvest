@@ -1,0 +1,293 @@
+{
+ "updated_utc": "2026-12-14 12:40",
+ "last_us_session": "2026-12-11",
+ "start": "2026-11-16",
+ "id": "twin-ny-1",
+ "hash": "11981f45fa20",
+ "need": 300,
+ "backtest": {
+  "trades": 1915,
+  "years": "2017–2026",
+  "mean_net_pct": 1.09,
+  "won_pct": 52.6,
+  "sd_pct": 9.4,
+  "control_mean_net_pct": 0.27
+ },
+ "rules_he": [
+  "חברה ממפות השרשרת שלנו שנסחרת באסיה עולה ביום אחד יותר מפי 2 מהתנודה הרגילה שלה, מעבר למדד של הבורסה שלה.",
+  "התאום: חברה מאותו תחום שנסחרת בניו יורק.",
+  "בפתיחה של ניו יורק באותו יום (אסיה כבר סגורה): אם התאום נפתח בלי עלייה מול הסגירה הקודמת שלו, קונים ב־$10,000 וירטואליים במחיר הפתיחה.",
+  "לכל חברה לכל היותר עסקה פתוחה אחת.",
+  "מוכרים בסגירה של יום המסחר העשירי. בלי עצירת הפסד, בלי שיקול דעת.",
+  "עמלות, מרווח ומסי בורסה כמו במחקר. התוצאה נמדדת מעבר לתשואה הרגילה של המניה ל־10 ימים (קבועה מיום הנעילה)."
+ ],
+ "experiment": {
+  "closed": 4,
+  "mean_net_pct": 0.99,
+  "won_pct": 25.0,
+  "t": 0.4,
+  "sum_usd": 395,
+  "vs_spy_pct": 1.23
+ },
+ "control": {
+  "closed": 71,
+  "mean_net_pct": 0.87,
+  "won_pct": 54.9,
+  "t": 1.12,
+  "sum_usd": 6143,
+  "vs_spy_pct": 2.27
+ },
+ "pending": [
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "leader_t": "SUNPHARMA.NS",
+   "city": "מומבאי",
+   "leader_date": "2026-12-14",
+   "jump": 3.3,
+   "z": 2.55,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "us": true,
+   "holding": false
+  },
+  {
+   "leader": "Lynas Rare Earths",
+   "leader_t": "LYC.AX",
+   "city": "סידני",
+   "leader_date": "2026-12-14",
+   "jump": 6.7,
+   "z": 2.03,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "us": true,
+   "holding": true
+  }
+ ],
+ "recent": [
+  {
+   "leader": "Lynas Rare Earths",
+   "city": "סידני",
+   "leader_date": "2026-12-10",
+   "jump": 6.9,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "entry": "2026-12-10",
+   "gap": -1.7,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "Delta Electronics",
+   "city": "טייוואן",
+   "leader_date": "2026-12-03",
+   "jump": 7.9,
+   "twin": "Vertiv",
+   "twin_t": "VRT",
+   "seg": "power-cooling",
+   "entry": "2026-12-03",
+   "gap": 1.21,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "leader_date": "2026-12-02",
+   "jump": 2.0,
+   "twin": "GlobalFoundries",
+   "twin_t": "GFS",
+   "seg": "foundry",
+   "entry": "2026-12-02",
+   "gap": -1.52,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "leader_date": "2026-12-02",
+   "jump": 2.0,
+   "twin": "Tower Semiconductor",
+   "twin_t": "TSEM",
+   "seg": "foundry",
+   "entry": "2026-12-02",
+   "gap": -3.78,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "China Northern Rare Earth",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-01",
+   "jump": 10.6,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "entry": "2026-12-01",
+   "gap": 2.8,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "SMIC",
+   "city": "הונג קונג",
+   "leader_date": "2026-11-27",
+   "jump": 14.3,
+   "twin": "GlobalFoundries",
+   "twin_t": "GFS",
+   "seg": "foundry",
+   "entry": "2026-11-27",
+   "gap": 3.04,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "SMIC",
+   "city": "הונג קונג",
+   "leader_date": "2026-11-27",
+   "jump": 14.3,
+   "twin": "Tower Semiconductor",
+   "twin_t": "TSEM",
+   "seg": "foundry",
+   "entry": "2026-11-27",
+   "gap": 5.96,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Infosys",
+   "city": "מומבאי",
+   "leader_date": "2026-11-26",
+   "jump": 4.4,
+   "twin": "Accenture",
+   "twin_t": "ACN",
+   "seg": "it-services",
+   "entry": "2026-11-27",
+   "gap": -0.2,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "Infosys",
+   "city": "מומבאי",
+   "leader_date": "2026-11-26",
+   "jump": 4.4,
+   "twin": "IBM",
+   "twin_t": "IBM",
+   "seg": "it-services",
+   "entry": "2026-11-27",
+   "gap": 0.88,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Infosys",
+   "city": "מומבאי",
+   "leader_date": "2026-11-26",
+   "jump": 4.4,
+   "twin": "Cognizant",
+   "twin_t": "CTSH",
+   "seg": "it-services",
+   "entry": "2026-11-27",
+   "gap": 0.3,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Lynas Rare Earths",
+   "city": "סידני",
+   "leader_date": "2026-11-26",
+   "jump": 7.1,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "entry": "2026-11-27",
+   "gap": 3.67,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Lasertec",
+   "city": "טוקיו",
+   "leader_date": "2026-11-27",
+   "jump": 7.9,
+   "twin": "KLA",
+   "twin_t": "KLAC",
+   "seg": "process-control",
+   "entry": "2026-11-27",
+   "gap": 3.91,
+   "bought": false,
+   "why": "opened_up"
+  }
+ ],
+ "open": [
+  {
+   "twin_t": "GFS",
+   "twin": "GlobalFoundries",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "days": 8,
+   "net_pct": -7.54
+  },
+  {
+   "twin_t": "TSEM",
+   "twin": "Tower Semiconductor",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "days": 8,
+   "net_pct": -10.92
+  },
+  {
+   "twin_t": "MP",
+   "twin": "MP Materials",
+   "leader": "Lynas Rare Earths",
+   "city": "סידני",
+   "entry": "2026-12-10",
+   "days": 2,
+   "net_pct": -7.57
+  }
+ ],
+ "closed": [
+  {
+   "twin_t": "ACN",
+   "twin": "Accenture",
+   "leader": "Infosys",
+   "city": "מומבאי",
+   "entry": "2026-11-27",
+   "exit": "2026-12-10",
+   "net_pct": -0.16
+  },
+  {
+   "twin_t": "NUE",
+   "twin": "Nucor",
+   "leader": "Nippon Steel",
+   "city": "טוקיו",
+   "entry": "2026-11-25",
+   "exit": "2026-12-09",
+   "net_pct": 8.22
+  },
+  {
+   "twin_t": "TER",
+   "twin": "Teradyne",
+   "leader": "Advantest",
+   "city": "טוקיו",
+   "entry": "2026-11-24",
+   "exit": "2026-12-08",
+   "net_pct": -1.69
+  },
+  {
+   "twin_t": "FORM",
+   "twin": "FormFactor",
+   "leader": "Advantest",
+   "city": "טוקיו",
+   "entry": "2026-11-24",
+   "exit": "2026-12-08",
+   "net_pct": -2.42
+  }
+ ]
+}
