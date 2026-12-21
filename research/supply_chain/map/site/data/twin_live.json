@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-15 12:41",
- "last_us_session": "2026-12-14",
+ "updated_utc": "2026-12-21 12:41",
+ "last_us_session": "2026-12-18",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -22,37 +22,102 @@
   "עמלות, מרווח ומסי בורסה כמו במחקר. התוצאה נמדדת מעבר לתשואה הרגילה של המניה ל־10 ימים (קבועה מיום הנעילה)."
  ],
  "experiment": {
-  "closed": 4,
-  "mean_net_pct": 0.99,
-  "won_pct": 25.0,
-  "t": 0.4,
-  "sum_usd": 395,
-  "vs_spy_pct": 1.23
+  "closed": 6,
+  "mean_net_pct": -3.57,
+  "won_pct": 16.7,
+  "t": -1.07,
+  "sum_usd": -2145,
+  "vs_spy_pct": -0.88
  },
  "control": {
-  "closed": 72,
-  "mean_net_pct": 1.02,
-  "won_pct": 55.6,
-  "t": 1.31,
-  "sum_usd": 7334,
-  "vs_spy_pct": 2.56
+  "closed": 96,
+  "mean_net_pct": 0.3,
+  "won_pct": 51.0,
+  "t": 0.44,
+  "sum_usd": 2867,
+  "vs_spy_pct": 1.49
  },
  "pending": [
   {
-   "leader": "Sun Pharma (owns Taro)",
-   "leader_t": "SUNPHARMA.NS",
-   "city": "מומבאי",
-   "leader_date": "2026-12-15",
-   "jump": 2.7,
-   "z": 2.08,
-   "twin": "Viatris",
-   "twin_t": "VTRS",
-   "seg": "generics",
+   "leader": "Hyundai Motor",
+   "leader_t": "005380.KS",
+   "city": "סיאול",
+   "leader_date": "2026-12-21",
+   "jump": 12.5,
+   "z": 3.73,
+   "twin": "General Motors",
+   "twin_t": "GM",
+   "seg": "automaker",
+   "us": true,
+   "holding": false
+  },
+  {
+   "leader": "Hyundai Motor",
+   "leader_t": "005380.KS",
+   "city": "סיאול",
+   "leader_date": "2026-12-21",
+   "jump": 12.5,
+   "z": 3.73,
+   "twin": "Ford",
+   "twin_t": "F",
+   "seg": "automaker",
    "us": true,
    "holding": false
   }
  ],
  "recent": [
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "leader_date": "2026-12-18",
+   "jump": 4.4,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "entry": "2026-12-18",
+   "gap": 0.2,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Pilbara Minerals (PLS)",
+   "city": "סידני",
+   "leader_date": "2026-12-16",
+   "jump": 9.4,
+   "twin": "Albemarle",
+   "twin_t": "ALB",
+   "seg": "lithium",
+   "entry": "2026-12-16",
+   "gap": 1.08,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "leader_date": "2026-12-16",
+   "jump": 2.9,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "entry": "2026-12-16",
+   "gap": -1.0,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "leader_date": "2026-12-15",
+   "jump": 2.7,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "entry": "2026-12-15",
+   "gap": 0.51,
+   "bought": false,
+   "why": "opened_up"
+  },
   {
    "leader": "Sun Pharma (owns Taro)",
    "city": "מומבאי",
@@ -156,90 +221,47 @@
    "gap": 3.04,
    "bought": false,
    "why": "opened_up"
-  },
-  {
-   "leader": "SMIC",
-   "city": "הונג קונג",
-   "leader_date": "2026-11-27",
-   "jump": 14.3,
-   "twin": "Tower Semiconductor",
-   "twin_t": "TSEM",
-   "seg": "foundry",
-   "entry": "2026-11-27",
-   "gap": 5.96,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "Infosys",
-   "city": "מומבאי",
-   "leader_date": "2026-11-26",
-   "jump": 4.4,
-   "twin": "Accenture",
-   "twin_t": "ACN",
-   "seg": "it-services",
-   "entry": "2026-11-27",
-   "gap": -0.2,
-   "bought": true,
-   "why": null
-  },
-  {
-   "leader": "Infosys",
-   "city": "מומבאי",
-   "leader_date": "2026-11-26",
-   "jump": 4.4,
-   "twin": "IBM",
-   "twin_t": "IBM",
-   "seg": "it-services",
-   "entry": "2026-11-27",
-   "gap": 0.88,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "Infosys",
-   "city": "מומבאי",
-   "leader_date": "2026-11-26",
-   "jump": 4.4,
-   "twin": "Cognizant",
-   "twin_t": "CTSH",
-   "seg": "it-services",
-   "entry": "2026-11-27",
-   "gap": 0.3,
-   "bought": false,
-   "why": "opened_up"
   }
  ],
  "open": [
-  {
-   "twin_t": "GFS",
-   "twin": "GlobalFoundries",
-   "leader": "TSMC",
-   "city": "טייוואן",
-   "entry": "2026-12-02",
-   "days": 9,
-   "net_pct": -10.42
-  },
-  {
-   "twin_t": "TSEM",
-   "twin": "Tower Semiconductor",
-   "leader": "TSMC",
-   "city": "טייוואן",
-   "entry": "2026-12-02",
-   "days": 9,
-   "net_pct": -13.39
-  },
   {
    "twin_t": "MP",
    "twin": "MP Materials",
    "leader": "Lynas Rare Earths",
    "city": "סידני",
    "entry": "2026-12-10",
+   "days": 7,
+   "net_pct": -8.16
+  },
+  {
+   "twin_t": "VTRS",
+   "twin": "Viatris",
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "entry": "2026-12-16",
    "days": 3,
-   "net_pct": -10.85
+   "net_pct": 4.68
   }
  ],
  "closed": [
+  {
+   "twin_t": "GFS",
+   "twin": "GlobalFoundries",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "exit": "2026-12-15",
+   "net_pct": -10.1
+  },
+  {
+   "twin_t": "TSEM",
+   "twin": "Tower Semiconductor",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "exit": "2026-12-15",
+   "net_pct": -15.3
+  },
   {
    "twin_t": "ACN",
    "twin": "Accenture",
