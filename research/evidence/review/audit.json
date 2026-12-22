@@ -1,0 +1,389 @@
+{
+  "graph": {
+    "earlier_years_only": {
+      "d0_5": {
+        "ci95_pp": [
+          -8.333,
+          11.111
+        ],
+        "lift_pp": 2.273,
+        "linked_positive": 69,
+        "mean_z_spread": 0.0471,
+        "placebo_positive": 66
+      },
+      "d1_5": {
+        "ci95_pp": [
+          -10.236,
+          9.701
+        ],
+        "lift_pp": 0.758,
+        "linked_positive": 71,
+        "mean_z_spread": -0.0413,
+        "placebo_positive": 70
+      },
+      "events": 132,
+      "months": 52,
+      "rows": 210
+    },
+    "matched": {
+      "d0_5": {
+        "ci95_pp": [
+          1.254,
+          11.701
+        ],
+        "lift_pp": 6.462,
+        "linked_positive": 351,
+        "mean_z_spread": 0.1012,
+        "placebo_positive": 311
+      },
+      "d1_5": {
+        "ci95_pp": [
+          -6.984,
+          4.298
+        ],
+        "lift_pp": -1.454,
+        "linked_positive": 320,
+        "mean_z_spread": 0.0493,
+        "placebo_positive": 329
+      },
+      "events": 619,
+      "months": 135,
+      "rows": 1440
+    },
+    "missing_clocks": [
+      "observed_at",
+      "published_at",
+      "decision_at"
+    ],
+    "rows": 1855,
+    "strict": {
+      "d0_5": null,
+      "d1_5": null,
+      "events": 0,
+      "months": 0,
+      "rows": 0
+    },
+    "supplier_rows": 820,
+    "supplier_share_after_event_year": 571,
+    "unmatched_or_incomplete": 415
+  },
+  "inputs_sha256": {
+    "supply_chain/data/ai/companies.csv": "edf069f55861984f6e592bc20e14863f335986a9baec5cb06b5f9a43fe60d8f0",
+    "supply_chain/data/chips/companies.csv": "2b2754c12fdda51a6f738eba4c050d4dd556a65a4989966351646bafdb870e2b",
+    "supply_chain/data/chips/earnings.json": "b3b32c261137f34e1ae34b7b9b1dc42132c1c5ae628430c7b36f320a34a0735f",
+    "supply_chain/data/chips/edges.csv": "c69a3fa17720f7b4b5d37f0b7909690ea8fdf927d87d765a574d2b5f886c98f6",
+    "supply_chain/data/chips/market.json": "a2d315ee788cc0a11883b1234cab8fd898f3c1740e3336df5a1e82e3ed42781f",
+    "supply_chain/data/chips/prices_weekly.json": "06852edd3e48bf34ff9c80fa867e83966955fa50fb63a1d9c0efdd854bbca00d",
+    "supply_chain/data/chips/pulses.json": "da1b38c8e0515819393ae80aeb028631fc651a063338d776955502f3daa045a4",
+    "supply_chain/data/energy/companies.csv": "d3cac97802d32754206840697491e13d5a02622557dc145b383c3a246e044e01",
+    "supply_chain/data/medical/companies.csv": "a36c486ebad1115f7a7b0134f85c889ee7a0c0bd09bb63e9619538b43a54c8f8",
+    "supply_chain/data/minerals/companies.csv": "fe5110a0a28ae7976425cab83b3fd7f9bba60b976266094209ccb46b7cfb060a",
+    "supply_chain/data/robotics/companies.csv": "8edc290d286851e81e4da4b2af94713258da8ebcd912ffc2d2afafccbcae018d",
+    "supply_chain/results/chips/shock_pairs.csv": "250e253ca4b0f013bd930befc4a24fb87b08b6ffa2ffd85a4b82b824d062c9dc",
+    "twin_live/ledger.csv": "ebdb96eb559a907ac05e78b8e283c27f353e220acacfe92ebcb8c09d10c7b932"
+  },
+  "mode": "retrospective_diagnostics_only",
+  "monthly": {
+    "issuers": {
+      "ASE": {
+        "forecast_twd": {
+          "blend": 87278378879.85915,
+          "last": 88615136000.0,
+          "seasonal": 85941621759.71829
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 4.7229,
+          "last": 6.022,
+          "seasonal": 5.526
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "GLOBALWAFERS": {
+        "forecast_twd": {
+          "blend": 4744536344.969621,
+          "last": 4764123000.0,
+          "seasonal": 4724949689.939241
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 9.7732,
+          "last": 13.4717,
+          "seasonal": 10.7009
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "HONHAI": {
+        "forecast_twd": {
+          "blend": 1263632075888.7202,
+          "last": 1305319612000.0,
+          "seasonal": 1221944539777.4402
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 7.4208,
+          "last": 10.2543,
+          "seasonal": 8.7012
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "MEDIATEK": {
+        "forecast_twd": {
+          "blend": 54644123125.631836,
+          "last": 55025656000.0,
+          "seasonal": 54262590251.26368
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 11.9857,
+          "last": 15.7253,
+          "seasonal": 10.7798
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "PSMC": {
+        "forecast_twd": {
+          "blend": 7863976837.448255,
+          "last": 8027766000.0,
+          "seasonal": 7700187674.896509
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 6.1244,
+          "last": 5.2624,
+          "seasonal": 7.1205
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "QUANTA": {
+        "forecast_twd": {
+          "blend": 385136102299.39624,
+          "last": 353250414000.0,
+          "seasonal": 417021790598.7925
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 13.0254,
+          "last": 15.0292,
+          "seasonal": 15.8727
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "TSMC": {
+        "forecast_twd": {
+          "blend": 561490674288.8533,
+          "last": 586890319000.0,
+          "seasonal": 536091029577.70654
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 7.4023,
+          "last": 10.2996,
+          "seasonal": 6.6716
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "UMC": {
+        "forecast_twd": {
+          "blend": 25890166732.54976,
+          "last": 25197532000.0,
+          "seasonal": 26582801465.09952
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 4.096,
+          "last": 4.8707,
+          "seasonal": 4.5935
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "UNIMICRON": {
+        "forecast_twd": {
+          "blend": 18890120566.552956,
+          "last": 18986087000.0,
+          "seasonal": 18794154133.105915
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 5.6955,
+          "last": 4.3939,
+          "seasonal": 7.5432
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      },
+      "VIS": {
+        "forecast_twd": {
+          "blend": 4687966838.249048,
+          "last": 4711355000.0,
+          "seasonal": 4664578676.498097
+        },
+        "latest_period": "2026-10",
+        "mape_pct": {
+          "blend": 11.5727,
+          "last": 18.2288,
+          "seasonal": 8.6254
+        },
+        "matched": 21,
+        "possible": 21,
+        "target_period": "2026-11"
+      }
+    },
+    "limitations": [
+      "Snapshot only. Publication times and revision vintages unavailable.",
+      "Revenue only. No inference about stock prices or returns."
+    ],
+    "mape_pct": {
+      "blend": 8.1819,
+      "last": 10.3558,
+      "seasonal": 8.6135
+    },
+    "matched": 210,
+    "possible": 210
+  },
+  "timing": {
+    "all": {
+      "early": {
+        "companies": 17,
+        "events": 21,
+        "mean_excess_pp": 0.092,
+        "mean_raw_pct": -0.027,
+        "median_excess_pp": -0.726,
+        "median_raw_pct": -1.12
+      },
+      "late": {
+        "companies": 33,
+        "events": 117,
+        "mean_excess_pp": -0.195,
+        "mean_raw_pct": 0.031,
+        "median_excess_pp": -0.085,
+        "median_raw_pct": -0.709
+      },
+      "usual": {
+        "companies": 36,
+        "events": 541,
+        "mean_excess_pp": -0.247,
+        "mean_raw_pct": 2.176,
+        "median_excess_pp": -0.352,
+        "median_raw_pct": 1.578
+      }
+    },
+    "before": {
+      "early": {
+        "companies": 13,
+        "events": 13,
+        "mean_excess_pp": -0.401,
+        "mean_raw_pct": -1.712,
+        "median_excess_pp": -0.726,
+        "median_raw_pct": -1.12
+      },
+      "late": {
+        "companies": 26,
+        "events": 62,
+        "mean_excess_pp": -1.251,
+        "mean_raw_pct": 0.712,
+        "median_excess_pp": -1.225,
+        "median_raw_pct": 0.336
+      },
+      "usual": {
+        "companies": 36,
+        "events": 280,
+        "mean_excess_pp": -0.009,
+        "mean_raw_pct": 2.787,
+        "median_excess_pp": 0.092,
+        "median_raw_pct": 1.993
+      }
+    },
+    "benchmark": "^SOX",
+    "events": 679,
+    "excluded": {
+      "ambiguous_or_short_history": 13,
+      "missing_or_incomplete_window": 29
+    },
+    "on_or_after": {
+      "early": {
+        "companies": 6,
+        "events": 8,
+        "mean_excess_pp": 0.892,
+        "mean_raw_pct": 2.711,
+        "median_excess_pp": -1.429,
+        "median_raw_pct": -0.213
+      },
+      "late": {
+        "companies": 28,
+        "events": 55,
+        "mean_excess_pp": 0.995,
+        "mean_raw_pct": -0.736,
+        "median_excess_pp": 0.166,
+        "median_raw_pct": -1.89
+      },
+      "usual": {
+        "companies": 36,
+        "events": 261,
+        "mean_excess_pp": -0.503,
+        "mean_raw_pct": 1.52,
+        "median_excess_pp": -0.707,
+        "median_raw_pct": 0.593
+      }
+    },
+    "split_by_release_date": "2024-05-10",
+    "status": "exploratory_realized_dates"
+  },
+  "twin": {
+    "all_controls": {
+      "after_cost_pct": 0.8276,
+      "entry_dates": 16,
+      "n": 97,
+      "net_excess_pct": 0.1949,
+      "raw_pct": 1.1492
+    },
+    "asia_us_pairs_all_memberships": 79,
+    "asia_us_pairs_first_membership": 67,
+    "experiment": {
+      "after_cost_pct": -2.807,
+      "entry_dates": 4,
+      "n": 6,
+      "net_excess_pct": -3.5748,
+      "raw_pct": -2.6841
+    },
+    "limitations": [
+      "Snapshot membership is not historical point-in-time membership.",
+      "Ledger means are per closed trade. Disjoint controls are not matched or independent.",
+      "No timestamped post-open executable quotes in the ledger. No v2 performance inferred."
+    ],
+    "memberships": 412,
+    "nonoverlapping_controls": {
+      "after_cost_pct": 1.0673,
+      "entry_dates": 16,
+      "n": 91,
+      "net_excess_pct": 0.4435,
+      "raw_pct": 1.4019
+    },
+    "nonoverlapping_us_controls": {
+      "after_cost_pct": -0.3525,
+      "entry_dates": 4,
+      "n": 17,
+      "net_excess_pct": -1.159,
+      "raw_pct": -0.2288
+    },
+    "same_position_controls": 6,
+    "tickers": 358
+  }
+}
