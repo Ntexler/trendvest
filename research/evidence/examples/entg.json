@@ -1,0 +1,24 @@
+{
+  "ticker": "ENTG",
+  "note": "Actual FY2025 10-K amounts in USD. All clocks illustrative, no historical decision claimed.",
+  "period_end": "2025-12-31",
+  "release_at": "2026-02-12T00:00:00Z",
+  "decision_at": "2026-12-22T18:10:00Z",
+  "expires_at": "2026-12-22T18:11:00Z",
+  "documents": [
+    {
+      "group": "accounts",
+      "source": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
+      "published_at": "2026-02-12T00:00:00Z",
+      "observed_at": "2026-12-22T18:10:00Z",
+      "fields": {
+        "revenue": 3196600000, "prior_revenue": 3241200000,
+        "cogs": 1776700000, "prior_cogs": 1754500000,
+        "inventory": 643200000, "prior_inventory": 638100000,
+        "receivables": 458700000, "prior_receivables": 495300000,
+        "net_income": 235600000, "cfo": 695400000,
+        "assets": 8350500000, "prior_assets": 8394600000
+      }
+    }
+  ]
+}
