@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21 12:41",
- "last_us_session": "2026-12-18",
+ "updated_utc": "2026-12-22 12:40",
+ "last_us_session": "2026-12-21",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -30,42 +30,68 @@
   "vs_spy_pct": -0.88
  },
  "control": {
-  "closed": 96,
-  "mean_net_pct": 0.3,
-  "won_pct": 51.0,
-  "t": 0.44,
-  "sum_usd": 2867,
+  "closed": 97,
+  "mean_net_pct": 0.19,
+  "won_pct": 50.5,
+  "t": 0.29,
+  "sum_usd": 1891,
   "vs_spy_pct": 1.49
  },
  "pending": [
   {
-   "leader": "Hyundai Motor",
-   "leader_t": "005380.KS",
-   "city": "סיאול",
-   "leader_date": "2026-12-21",
-   "jump": 12.5,
-   "z": 3.73,
-   "twin": "General Motors",
-   "twin_t": "GM",
-   "seg": "automaker",
+   "leader": "China Northern Rare Earth",
+   "leader_t": "600111.SS",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-22",
+   "jump": 5.5,
+   "z": 2.11,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
    "us": true,
-   "holding": false
+   "holding": true
   },
   {
-   "leader": "Hyundai Motor",
-   "leader_t": "005380.KS",
-   "city": "סיאול",
-   "leader_date": "2026-12-21",
-   "jump": 12.5,
-   "z": 3.73,
-   "twin": "Ford",
-   "twin_t": "F",
-   "seg": "automaker",
+   "leader": "Mitsubishi Electric",
+   "leader_t": "6503.T",
+   "city": "טוקיו",
+   "leader_date": "2026-12-22",
+   "jump": 3.7,
+   "z": 2.07,
+   "twin": "Rockwell Automation",
+   "twin_t": "ROK",
+   "seg": "controllers-software",
    "us": true,
    "holding": false
   }
  ],
  "recent": [
+  {
+   "leader": "Hyundai Motor",
+   "city": "סיאול",
+   "leader_date": "2026-12-21",
+   "jump": 12.5,
+   "twin": "General Motors",
+   "twin_t": "GM",
+   "seg": "automaker",
+   "entry": "2026-12-21",
+   "gap": 1.72,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Hyundai Motor",
+   "city": "סיאול",
+   "leader_date": "2026-12-21",
+   "jump": 12.5,
+   "twin": "Ford",
+   "twin_t": "F",
+   "seg": "automaker",
+   "entry": "2026-12-21",
+   "gap": 0.93,
+   "bought": false,
+   "why": "opened_up"
+  },
   {
    "leader": "Sun Pharma (owns Taro)",
    "city": "מומבאי",
@@ -195,32 +221,6 @@
    "gap": -3.78,
    "bought": true,
    "why": null
-  },
-  {
-   "leader": "China Northern Rare Earth",
-   "city": "שנגחאי",
-   "leader_date": "2026-12-01",
-   "jump": 10.6,
-   "twin": "MP Materials",
-   "twin_t": "MP",
-   "seg": "rare-earths",
-   "entry": "2026-12-01",
-   "gap": 2.8,
-   "bought": false,
-   "why": "opened_up"
-  },
-  {
-   "leader": "SMIC",
-   "city": "הונג קונג",
-   "leader_date": "2026-11-27",
-   "jump": 14.3,
-   "twin": "GlobalFoundries",
-   "twin_t": "GFS",
-   "seg": "foundry",
-   "entry": "2026-11-27",
-   "gap": 3.04,
-   "bought": false,
-   "why": "opened_up"
   }
  ],
  "open": [
@@ -230,8 +230,8 @@
    "leader": "Lynas Rare Earths",
    "city": "סידני",
    "entry": "2026-12-10",
-   "days": 7,
-   "net_pct": -8.16
+   "days": 8,
+   "net_pct": -6.32
   },
   {
    "twin_t": "VTRS",
@@ -239,8 +239,8 @@
    "leader": "Sun Pharma (owns Taro)",
    "city": "מומבאי",
    "entry": "2026-12-16",
-   "days": 3,
-   "net_pct": 4.68
+   "days": 4,
+   "net_pct": 3.82
   }
  ],
  "closed": [
