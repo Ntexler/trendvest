@@ -1,0 +1,100 @@
+{
+ "part1_labelled_days": 65,
+ "part1_accuracy_pct": {
+  "rules": 33.8,
+  "plain": 60.0,
+  "combined": 76.9
+ },
+ "part1_agreed_days": 135,
+ "part1_agreed_changed_by_combined": [
+  [
+   "Franco-Nevada",
+   "2026-08-19",
+   "news",
+   "->",
+   "report"
+  ],
+  [
+   "Hon Hai",
+   "2025-10-16",
+   "deal",
+   "->",
+   "news"
+  ],
+  [
+   "Amazon",
+   "2025-08-01",
+   "deal",
+   "->",
+   "news"
+  ],
+  [
+   "Amazon",
+   "2025-08-01",
+   "deal",
+   "->",
+   "news"
+  ],
+  [
+   "Amazon",
+   "2025-08-01",
+   "deal",
+   "->",
+   "news"
+  ],
+  [
+   "SpaceX",
+   "2026-06-22",
+   "deal",
+   "->",
+   "news"
+  ],
+  [
+   "Hon Hai",
+   "2025-10-16",
+   "deal",
+   "->",
+   "news"
+  ],
+  [
+   "MediaTek",
+   "2026-04-22",
+   "deal",
+   "->",
+   "news"
+  ]
+ ],
+ "part2_answered": 150,
+ "part2_combined_vs_rules_disagree": 41,
+ "part2_kinds": {
+  "rules": {
+   "report": 48,
+   "analyst": 2,
+   "deal": 15,
+   "regulation": 11,
+   "news": 74
+  },
+  "combined": {
+   "report": 36,
+   "analyst": 1,
+   "deal": 10,
+   "regulation": 2,
+   "news": 101
+  }
+ },
+ "calls": 350,
+ "fallbacks": 0,
+ "part2_judged": {
+  "who_was_right_on_disagreements": {
+   "combined": 30,
+   "rules": 10,
+   "neither": 1
+  },
+  "accuracy_if_agreed_days_are_right_pct": {
+   "combined": 92.7,
+   "rules": 79.3
+  },
+  "judged_by": "Claude, from the headlines only, 2026-12-22; the combined rule was fixed before these days were seen",
+  "combined_misses": "mostly tariff and export-rule days (Apple Apr 2025, Lynas) that it called 'news', and two earnings days"
+ }
+}

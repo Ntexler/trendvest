@@ -9,6 +9,11 @@ Always returns the same shape, so the site never depends on Jev:
   rules_kind  what the keyword rules say (kept for comparison)
 Jev's answer is used only when it is sure enough (MIN_CONF); otherwise the day is "news" (headlines that do not say why),
 which is the honest answer. Headlines that are not about the company (about < 0.4) are also "news".
+Two guards from the first test on 200 days (results/jev_eval.csv), where plain Jev missed real earnings days and called
+small press releases "deals":
+  * a separate yes/no question "do these headlines report the company's own results?" - a report when it says yes
+    (>= 0.6), or when the keyword rules found a report and Jev does not clearly deny it (>= 0.3);
+  * a "deal" or "regulation" only when Jev also judges the news big enough to move the stock that day (>= 0.5).
 """
 from __future__ import annotations
 
@@ -44,6 +49,10 @@ def classify(company: str, headlines: list[dict], rules_kind: str | None, jev: J
         "kind": {"type": "choice", "instructions": f"What most likely explains a big one-day move in {company}'s stock, according to these headlines?",
                  "criteria": KIND_OPTIONS},
         "tone": {"type": "score", "instructions": f"How good or bad are these headlines for {company}?", "criteria": TONE},
+        "results": {"type": "noul", "instructions": f"Do these headlines report {company}'s own quarterly or annual results, "
+                    "sales or delivery figures, or its guidance?"},
+        "material": {"type": "noul", "instructions": f"Is the news in these headlines big enough to move {company}'s stock price "
+                     "noticeably on that day?"},
     }
     try:
         a = jev.ask(state, qs)
@@ -51,7 +60,14 @@ def classify(company: str, headlines: list[dict], rules_kind: str | None, jev: J
         out["fallback_reason"] = str(e)
         return out
     conf = float(a["kind"].get("confidence") or a["kind"].get("probabilities", {}).get(a["kind"]["choice"], 0))
-    about = a["about"]["noul"]
-    kind = a["kind"]["choice"] if conf >= MIN_CONF and about >= 0.4 else "news"
-    out.update(kind=kind, source="jev", confidence=round(conf, 3), about=round(about, 3), tone=round(a["tone"]["score"] - 2, 2))
+    about, res, mat = a["about"]["noul"], a["results"]["noul"], a["material"]["noul"]
+    plain = a["kind"]["choice"] if conf >= MIN_CONF and about >= 0.4 else "news"
+    if res >= 0.6 or (rules_kind == "report" and res >= 0.3):
+        kind, conf = "report", max(res, conf if a["kind"]["choice"] == "report" else 0)
+    elif plain in ("deal", "regulation") and mat < 0.5:
+        kind = "news"
+    else:
+        kind = plain
+    out.update(kind=kind, source="jev", confidence=round(conf, 3), about=round(about, 3), tone=round(a["tone"]["score"] - 2, 2),
+               results=round(res, 3), material=round(mat, 3), jev_plain=plain)
     return out
