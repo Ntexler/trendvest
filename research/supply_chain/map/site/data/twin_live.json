@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 12:40",
- "last_us_session": "2026-12-21",
+ "updated_utc": "2026-12-24 12:41",
+ "last_us_session": "2026-12-23",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -22,50 +22,49 @@
   "עמלות, מרווח ומסי בורסה כמו במחקר. התוצאה נמדדת מעבר לתשואה הרגילה של המניה ל־10 ימים (קבועה מיום הנעילה)."
  ],
  "experiment": {
-  "closed": 6,
-  "mean_net_pct": -3.57,
-  "won_pct": 16.7,
-  "t": -1.07,
-  "sum_usd": -2145,
-  "vs_spy_pct": -0.88
+  "closed": 7,
+  "mean_net_pct": -2.41,
+  "won_pct": 28.6,
+  "t": -0.79,
+  "sum_usd": -1684,
+  "vs_spy_pct": -0.38
  },
  "control": {
-  "closed": 97,
-  "mean_net_pct": 0.19,
-  "won_pct": 50.5,
-  "t": 0.29,
-  "sum_usd": 1891,
-  "vs_spy_pct": 1.49
+  "closed": 102,
+  "mean_net_pct": -0.06,
+  "won_pct": 48.0,
+  "t": -0.09,
+  "sum_usd": -576,
+  "vs_spy_pct": 0.98
  },
- "pending": [
+ "pending": [],
+ "recent": [
   {
    "leader": "China Northern Rare Earth",
-   "leader_t": "600111.SS",
    "city": "שנגחאי",
    "leader_date": "2026-12-22",
    "jump": 5.5,
-   "z": 2.11,
    "twin": "MP Materials",
    "twin_t": "MP",
    "seg": "rare-earths",
-   "us": true,
-   "holding": true
+   "entry": "2026-12-22",
+   "gap": 7.01,
+   "bought": false,
+   "why": "opened_up"
   },
   {
    "leader": "Mitsubishi Electric",
-   "leader_t": "6503.T",
    "city": "טוקיו",
    "leader_date": "2026-12-22",
    "jump": 3.7,
-   "z": 2.07,
    "twin": "Rockwell Automation",
    "twin_t": "ROK",
    "seg": "controllers-software",
-   "us": true,
-   "holding": false
-  }
- ],
- "recent": [
+   "entry": "2026-12-22",
+   "gap": -0.96,
+   "bought": true,
+   "why": null
+  },
   {
    "leader": "Hyundai Motor",
    "city": "סיאול",
@@ -195,55 +194,38 @@
    "gap": 1.21,
    "bought": false,
    "why": "opened_up"
-  },
-  {
-   "leader": "TSMC",
-   "city": "טייוואן",
-   "leader_date": "2026-12-02",
-   "jump": 2.0,
-   "twin": "GlobalFoundries",
-   "twin_t": "GFS",
-   "seg": "foundry",
-   "entry": "2026-12-02",
-   "gap": -1.52,
-   "bought": true,
-   "why": null
-  },
-  {
-   "leader": "TSMC",
-   "city": "טייוואן",
-   "leader_date": "2026-12-02",
-   "jump": 2.0,
-   "twin": "Tower Semiconductor",
-   "twin_t": "TSEM",
-   "seg": "foundry",
-   "entry": "2026-12-02",
-   "gap": -3.78,
-   "bought": true,
-   "why": null
   }
  ],
  "open": [
-  {
-   "twin_t": "MP",
-   "twin": "MP Materials",
-   "leader": "Lynas Rare Earths",
-   "city": "סידני",
-   "entry": "2026-12-10",
-   "days": 8,
-   "net_pct": -6.32
-  },
   {
    "twin_t": "VTRS",
    "twin": "Viatris",
    "leader": "Sun Pharma (owns Taro)",
    "city": "מומבאי",
    "entry": "2026-12-16",
-   "days": 4,
-   "net_pct": 3.82
+   "days": 6,
+   "net_pct": 3.31
+  },
+  {
+   "twin_t": "ROK",
+   "twin": "Rockwell Automation",
+   "leader": "Mitsubishi Electric",
+   "city": "טוקיו",
+   "entry": "2026-12-22",
+   "days": 2,
+   "net_pct": 2.13
   }
  ],
  "closed": [
+  {
+   "twin_t": "MP",
+   "twin": "MP Materials",
+   "leader": "Lynas Rare Earths",
+   "city": "סידני",
+   "entry": "2026-12-10",
+   "exit": "2026-12-23",
+   "net_pct": 4.61
+  },
   {
    "twin_t": "GFS",
    "twin": "GlobalFoundries",
