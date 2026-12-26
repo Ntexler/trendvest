@@ -1,0 +1,61 @@
+# What the headlines of each day say, judged by a reader (Claude, 2026-12-22, from the headlines only, after seeing both
+# answers - so the guards were tuned on these days; the fresh sample in eval_hybrid.py is the fair test).
+company,date,label
+ASML,2026-07-07,news
+AMD,2026-11-09,analyst
+Soulbrain,2026-03-11,news
+Apple,2025-08-06,regulation
+TotalEnergies,2026-04-01,news
+Vestas,2025-05-13,news
+BYD,2026-07-03,report
+Siemens Energy,2025-11-21,news
+Amazon,2025-10-31,news
+Franco-Nevada,2026-06-05,report
+CATL,2026-09-15,news
+AMD,2026-11-05,report
+Philips,2025-12-04,analyst
+Siemens,2025-02-13,news
+BYD,2025-09-01,report
+Terna,2025-03-05,news
+Infosys,2026-06-02,news
+Samsung Electronics,2026-06-01,news
+Palo Alto Networks,2026-08-27,news
+Lam Research,2026-02-04,news
+Samsung Electronics,2026-08-24,news
+AMD,2026-07-30,news
+Nvidia,2025-04-09,regulation
+CMOC Group,2025-09-25,regulation
+Infosys,2026-06-19,news
+CATL,2025-11-13,deal
+SQM,2026-04-17,news
+Hon Hai,2025-04-11,news
+CATL,2025-09-15,analyst
+Wheaton Precious Metals,2026-11-04,report
+Sanofi,2026-07-30,report
+Vestas,2025-05-06,report
+Shell,2026-10-23,deal
+Apple,2026-06-25,news
+AstraZeneca,2026-07-10,news
+ASML,2025-01-27,news
+Alibaba,2025-08-29,report
+ABB,2026-09-14,news
+Hon Hai,2026-04-24,news
+Infosys,2026-04-24,report
+AutoStore,2026-04-23,report
+Zijin Mining,2026-02-02,news
+Alphabet,2026-07-31,report
+AstraZeneca,2026-07-09,news
+Alphabet,2025-05-07,news
+Tencent,2025-01-07,regulation
+Equinor,2025-04-09,news
+BHP,2026-10-15,news
+Divi's Laboratories,2026-10-27,news
+Advantest,2026-06-25,news
+Hon Hai,2025-04-08,news
+GSK,2025-07-18,regulation
+Zijin Mining,2026-06-23,news
+Toyota,2026-06-26,news
+Lynas Rare Earths,2025-07-11,news
+Oracle,2026-04-13,news
+ABB,2026-10-20,report
+Roche,2025-10-01,news

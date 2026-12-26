@@ -1,0 +1,284 @@
+{
+ "updated_utc": "2026-12-25 12:40",
+ "last_us_session": "2026-12-24",
+ "start": "2026-11-16",
+ "id": "twin-ny-1",
+ "hash": "11981f45fa20",
+ "need": 300,
+ "backtest": {
+  "trades": 1915,
+  "years": "2017–2026",
+  "mean_net_pct": 1.09,
+  "won_pct": 52.6,
+  "sd_pct": 9.4,
+  "control_mean_net_pct": 0.27
+ },
+ "rules_he": [
+  "חברה ממפות השרשרת שלנו שנסחרת באסיה עולה ביום אחד יותר מפי 2 מהתנודה הרגילה שלה, מעבר למדד של הבורסה שלה.",
+  "התאום: חברה מאותו תחום שנסחרת בניו יורק.",
+  "בפתיחה של ניו יורק באותו יום (אסיה כבר סגורה): אם התאום נפתח בלי עלייה מול הסגירה הקודמת שלו, קונים ב־$10,000 וירטואליים במחיר הפתיחה.",
+  "לכל חברה לכל היותר עסקה פתוחה אחת.",
+  "מוכרים בסגירה של יום המסחר העשירי. בלי עצירת הפסד, בלי שיקול דעת.",
+  "עמלות, מרווח ומסי בורסה כמו במחקר. התוצאה נמדדת מעבר לתשואה הרגילה של המניה ל־10 ימים (קבועה מיום הנעילה)."
+ ],
+ "experiment": {
+  "closed": 7,
+  "mean_net_pct": -2.41,
+  "won_pct": 28.6,
+  "t": -0.79,
+  "sum_usd": -1684,
+  "vs_spy_pct": -0.38
+ },
+ "control": {
+  "closed": 102,
+  "mean_net_pct": -0.06,
+  "won_pct": 48.0,
+  "t": -0.09,
+  "sum_usd": -576,
+  "vs_spy_pct": 0.98
+ },
+ "pending": [],
+ "recent": [
+  {
+   "leader": "China Northern Rare Earth",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-22",
+   "jump": 5.5,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "entry": "2026-12-22",
+   "gap": 7.01,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Mitsubishi Electric",
+   "city": "טוקיו",
+   "leader_date": "2026-12-22",
+   "jump": 3.7,
+   "twin": "Rockwell Automation",
+   "twin_t": "ROK",
+   "seg": "controllers-software",
+   "entry": "2026-12-22",
+   "gap": -0.96,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "Hyundai Motor",
+   "city": "סיאול",
+   "leader_date": "2026-12-21",
+   "jump": 12.5,
+   "twin": "General Motors",
+   "twin_t": "GM",
+   "seg": "automaker",
+   "entry": "2026-12-21",
+   "gap": 1.72,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Hyundai Motor",
+   "city": "סיאול",
+   "leader_date": "2026-12-21",
+   "jump": 12.5,
+   "twin": "Ford",
+   "twin_t": "F",
+   "seg": "automaker",
+   "entry": "2026-12-21",
+   "gap": 0.93,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "leader_date": "2026-12-18",
+   "jump": 4.4,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "entry": "2026-12-18",
+   "gap": 0.2,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Pilbara Minerals (PLS)",
+   "city": "סידני",
+   "leader_date": "2026-12-16",
+   "jump": 9.4,
+   "twin": "Albemarle",
+   "twin_t": "ALB",
+   "seg": "lithium",
+   "entry": "2026-12-16",
+   "gap": 1.08,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "leader_date": "2026-12-16",
+   "jump": 2.9,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "entry": "2026-12-16",
+   "gap": -1.0,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "leader_date": "2026-12-15",
+   "jump": 2.7,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "entry": "2026-12-15",
+   "gap": 0.51,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "leader_date": "2026-12-14",
+   "jump": 3.3,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "entry": "2026-12-14",
+   "gap": 0.73,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Lynas Rare Earths",
+   "city": "סידני",
+   "leader_date": "2026-12-14",
+   "jump": 6.7,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "entry": "2026-12-14",
+   "gap": -2.75,
+   "bought": false,
+   "why": "already_holding"
+  },
+  {
+   "leader": "Lynas Rare Earths",
+   "city": "סידני",
+   "leader_date": "2026-12-10",
+   "jump": 6.9,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "entry": "2026-12-10",
+   "gap": -1.7,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "Delta Electronics",
+   "city": "טייוואן",
+   "leader_date": "2026-12-03",
+   "jump": 7.9,
+   "twin": "Vertiv",
+   "twin_t": "VRT",
+   "seg": "power-cooling",
+   "entry": "2026-12-03",
+   "gap": 1.21,
+   "bought": false,
+   "why": "opened_up"
+  }
+ ],
+ "open": [
+  {
+   "twin_t": "VTRS",
+   "twin": "Viatris",
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "entry": "2026-12-16",
+   "days": 7,
+   "net_pct": 3.56
+  },
+  {
+   "twin_t": "ROK",
+   "twin": "Rockwell Automation",
+   "leader": "Mitsubishi Electric",
+   "city": "טוקיו",
+   "entry": "2026-12-22",
+   "days": 3,
+   "net_pct": 2.46
+  }
+ ],
+ "closed": [
+  {
+   "twin_t": "MP",
+   "twin": "MP Materials",
+   "leader": "Lynas Rare Earths",
+   "city": "סידני",
+   "entry": "2026-12-10",
+   "exit": "2026-12-23",
+   "net_pct": 4.61
+  },
+  {
+   "twin_t": "GFS",
+   "twin": "GlobalFoundries",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "exit": "2026-12-15",
+   "net_pct": -10.1
+  },
+  {
+   "twin_t": "TSEM",
+   "twin": "Tower Semiconductor",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "exit": "2026-12-15",
+   "net_pct": -15.3
+  },
+  {
+   "twin_t": "ACN",
+   "twin": "Accenture",
+   "leader": "Infosys",
+   "city": "מומבאי",
+   "entry": "2026-11-27",
+   "exit": "2026-12-10",
+   "net_pct": -0.16
+  },
+  {
+   "twin_t": "NUE",
+   "twin": "Nucor",
+   "leader": "Nippon Steel",
+   "city": "טוקיו",
+   "entry": "2026-11-25",
+   "exit": "2026-12-09",
+   "net_pct": 8.22
+  },
+  {
+   "twin_t": "TER",
+   "twin": "Teradyne",
+   "leader": "Advantest",
+   "city": "טוקיו",
+   "entry": "2026-11-24",
+   "exit": "2026-12-08",
+   "net_pct": -1.69
+  },
+  {
+   "twin_t": "FORM",
+   "twin": "FormFactor",
+   "leader": "Advantest",
+   "city": "טוקיו",
+   "entry": "2026-11-24",
+   "exit": "2026-12-08",
+   "net_pct": -2.42
+  }
+ ]
+}
