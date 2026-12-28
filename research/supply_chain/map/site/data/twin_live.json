@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-25 12:40",
+ "updated_utc": "2026-12-28 12:40",
  "last_us_session": "2026-12-24",
  "start": "2026-11-16",
  "id": "twin-ny-1",
@@ -30,14 +30,28 @@
   "vs_spy_pct": -0.38
  },
  "control": {
-  "closed": 102,
-  "mean_net_pct": -0.06,
-  "won_pct": 48.0,
-  "t": -0.09,
-  "sum_usd": -576,
+  "closed": 104,
+  "mean_net_pct": 0.05,
+  "won_pct": 48.1,
+  "t": 0.08,
+  "sum_usd": 537,
   "vs_spy_pct": 0.98
  },
- "pending": [],
+ "pending": [
+  {
+   "leader": "Baoshan Iron & Steel (China Baowu)",
+   "leader_t": "600019.SS",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-28",
+   "jump": 3.2,
+   "z": 2.19,
+   "twin": "Nucor",
+   "twin_t": "NUE",
+   "seg": "steel",
+   "us": true,
+   "holding": false
+  }
+ ],
  "recent": [
   {
    "leader": "China Northern Rare Earth",
