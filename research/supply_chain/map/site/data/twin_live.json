@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 12:40",
- "last_us_session": "2026-12-24",
+ "updated_utc": "2026-12-29 12:40",
+ "last_us_session": "2026-12-28",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -30,29 +30,28 @@
   "vs_spy_pct": -0.38
  },
  "control": {
-  "closed": 104,
-  "mean_net_pct": 0.05,
+  "closed": 106,
+  "mean_net_pct": 0.25,
   "won_pct": 48.1,
-  "t": 0.08,
-  "sum_usd": 537,
-  "vs_spy_pct": 0.98
+  "t": 0.38,
+  "sum_usd": 2692,
+  "vs_spy_pct": 1.13
  },
- "pending": [
+ "pending": [],
+ "recent": [
   {
    "leader": "Baoshan Iron & Steel (China Baowu)",
-   "leader_t": "600019.SS",
    "city": "שנגחאי",
    "leader_date": "2026-12-28",
    "jump": 3.2,
-   "z": 2.19,
    "twin": "Nucor",
    "twin_t": "NUE",
    "seg": "steel",
-   "us": true,
-   "holding": false
-  }
- ],
- "recent": [
+   "entry": "2026-12-28",
+   "gap": -0.42,
+   "bought": true,
+   "why": null
+  },
   {
    "leader": "China Northern Rare Earth",
    "city": "שנגחאי",
@@ -195,19 +194,6 @@
    "gap": -1.7,
    "bought": true,
    "why": null
-  },
-  {
-   "leader": "Delta Electronics",
-   "city": "טייוואן",
-   "leader_date": "2026-12-03",
-   "jump": 7.9,
-   "twin": "Vertiv",
-   "twin_t": "VRT",
-   "seg": "power-cooling",
-   "entry": "2026-12-03",
-   "gap": 1.21,
-   "bought": false,
-   "why": "opened_up"
   }
  ],
  "open": [
@@ -217,8 +203,8 @@
    "leader": "Sun Pharma (owns Taro)",
    "city": "מומבאי",
    "entry": "2026-12-16",
-   "days": 7,
-   "net_pct": 3.56
+   "days": 8,
+   "net_pct": 2.43
   },
   {
    "twin_t": "ROK",
@@ -226,8 +212,17 @@
    "leader": "Mitsubishi Electric",
    "city": "טוקיו",
    "entry": "2026-12-22",
-   "days": 3,
-   "net_pct": 2.46
+   "days": 4,
+   "net_pct": 2.57
+  },
+  {
+   "twin_t": "NUE",
+   "twin": "Nucor",
+   "leader": "Baoshan Iron & Steel (China Baowu)",
+   "city": "שנגחאי",
+   "entry": "2026-12-28",
+   "days": 1,
+   "net_pct": 1.38
   }
  ],
  "closed": [
