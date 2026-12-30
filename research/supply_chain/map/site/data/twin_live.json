@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-29 12:40",
- "last_us_session": "2026-12-28",
+ "updated_utc": "2026-12-30 12:40",
+ "last_us_session": "2026-12-29",
  "start": "2026-11-16",
  "id": "twin-ny-1",
  "hash": "11981f45fa20",
@@ -37,7 +37,21 @@
   "sum_usd": 2692,
   "vs_spy_pct": 1.13
  },
- "pending": [],
+ "pending": [
+  {
+   "leader": "Baoshan Iron & Steel (China Baowu)",
+   "leader_t": "600019.SS",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-30",
+   "jump": 3.3,
+   "z": 2.23,
+   "twin": "Nucor",
+   "twin_t": "NUE",
+   "seg": "steel",
+   "us": true,
+   "holding": true
+  }
+ ],
  "recent": [
   {
    "leader": "Baoshan Iron & Steel (China Baowu)",
@@ -203,8 +217,8 @@
    "leader": "Sun Pharma (owns Taro)",
    "city": "מומבאי",
    "entry": "2026-12-16",
-   "days": 8,
-   "net_pct": 2.43
+   "days": 9,
+   "net_pct": 1.88
   },
   {
    "twin_t": "ROK",
@@ -212,8 +226,8 @@
    "leader": "Mitsubishi Electric",
    "city": "טוקיו",
    "entry": "2026-12-22",
-   "days": 4,
-   "net_pct": 2.57
+   "days": 5,
+   "net_pct": 2.34
   },
   {
    "twin_t": "NUE",
@@ -221,8 +235,8 @@
    "leader": "Baoshan Iron & Steel (China Baowu)",
    "city": "שנגחאי",
    "entry": "2026-12-28",
-   "days": 1,
-   "net_pct": 1.38
+   "days": 2,
+   "net_pct": 3.17
   }
  ],
  "closed": [
