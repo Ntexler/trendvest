@@ -1,0 +1,311 @@
+{
+ "updated_utc": "2027-01-01 12:41",
+ "last_us_session": "2026-12-31",
+ "start": "2026-11-16",
+ "id": "twin-ny-1",
+ "hash": "11981f45fa20",
+ "need": 300,
+ "backtest": {
+  "trades": 1915,
+  "years": "2017–2026",
+  "mean_net_pct": 1.09,
+  "won_pct": 52.6,
+  "sd_pct": 9.4,
+  "control_mean_net_pct": 0.27
+ },
+ "rules_he": [
+  "חברה ממפות השרשרת שלנו שנסחרת באסיה עולה ביום אחד יותר מפי 2 מהתנודה הרגילה שלה, מעבר למדד של הבורסה שלה.",
+  "התאום: חברה מאותו תחום שנסחרת בניו יורק.",
+  "בפתיחה של ניו יורק באותו יום (אסיה כבר סגורה): אם התאום נפתח בלי עלייה מול הסגירה הקודמת שלו, קונים ב־$10,000 וירטואליים במחיר הפתיחה.",
+  "לכל חברה לכל היותר עסקה פתוחה אחת.",
+  "מוכרים בסגירה של יום המסחר העשירי. בלי עצירת הפסד, בלי שיקול דעת.",
+  "עמלות, מרווח ומסי בורסה כמו במחקר. התוצאה נמדדת מעבר לתשואה הרגילה של המניה ל־10 ימים (קבועה מיום הנעילה)."
+ ],
+ "experiment": {
+  "closed": 8,
+  "mean_net_pct": -2.01,
+  "won_pct": 37.5,
+  "t": -0.75,
+  "sum_usd": -1608,
+  "vs_spy_pct": -0.85
+ },
+ "control": {
+  "closed": 111,
+  "mean_net_pct": 0.34,
+  "won_pct": 50.5,
+  "t": 0.52,
+  "sum_usd": 3753,
+  "vs_spy_pct": 0.94
+ },
+ "pending": [],
+ "recent": [
+  {
+   "leader": "Zijin Mining",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-31",
+   "jump": 8.1,
+   "twin": "Freeport-McMoRan",
+   "twin_t": "FCX",
+   "seg": "copper",
+   "entry": "2026-12-31",
+   "gap": 11.53,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Zijin Mining",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-31",
+   "jump": 8.1,
+   "twin": "Southern Copper",
+   "twin_t": "SCCO",
+   "seg": "copper",
+   "entry": "2026-12-31",
+   "gap": 6.18,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "LONGi Green Energy",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-31",
+   "jump": 3.9,
+   "twin": "First Solar",
+   "twin_t": "FSLR",
+   "seg": "solar-module",
+   "entry": "2026-12-31",
+   "gap": -0.66,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "LONGi Green Energy",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-31",
+   "jump": 3.9,
+   "twin": "JinkoSolar",
+   "twin_t": "JKS",
+   "seg": "solar-module",
+   "entry": "2026-12-31",
+   "gap": -0.3,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "Baoshan Iron & Steel (China Baowu)",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-30",
+   "jump": 3.3,
+   "twin": "Nucor",
+   "twin_t": "NUE",
+   "seg": "steel",
+   "entry": "2026-12-30",
+   "gap": -0.05,
+   "bought": false,
+   "why": "already_holding"
+  },
+  {
+   "leader": "Baoshan Iron & Steel (China Baowu)",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-28",
+   "jump": 3.2,
+   "twin": "Nucor",
+   "twin_t": "NUE",
+   "seg": "steel",
+   "entry": "2026-12-28",
+   "gap": -0.42,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "China Northern Rare Earth",
+   "city": "שנגחאי",
+   "leader_date": "2026-12-22",
+   "jump": 5.5,
+   "twin": "MP Materials",
+   "twin_t": "MP",
+   "seg": "rare-earths",
+   "entry": "2026-12-22",
+   "gap": 7.01,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Mitsubishi Electric",
+   "city": "טוקיו",
+   "leader_date": "2026-12-22",
+   "jump": 3.7,
+   "twin": "Rockwell Automation",
+   "twin_t": "ROK",
+   "seg": "controllers-software",
+   "entry": "2026-12-22",
+   "gap": -0.96,
+   "bought": true,
+   "why": null
+  },
+  {
+   "leader": "Hyundai Motor",
+   "city": "סיאול",
+   "leader_date": "2026-12-21",
+   "jump": 12.5,
+   "twin": "General Motors",
+   "twin_t": "GM",
+   "seg": "automaker",
+   "entry": "2026-12-21",
+   "gap": 1.72,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Hyundai Motor",
+   "city": "סיאול",
+   "leader_date": "2026-12-21",
+   "jump": 12.5,
+   "twin": "Ford",
+   "twin_t": "F",
+   "seg": "automaker",
+   "entry": "2026-12-21",
+   "gap": 0.93,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "leader_date": "2026-12-18",
+   "jump": 4.4,
+   "twin": "Viatris",
+   "twin_t": "VTRS",
+   "seg": "generics",
+   "entry": "2026-12-18",
+   "gap": 0.2,
+   "bought": false,
+   "why": "opened_up"
+  },
+  {
+   "leader": "Pilbara Minerals (PLS)",
+   "city": "סידני",
+   "leader_date": "2026-12-16",
+   "jump": 9.4,
+   "twin": "Albemarle",
+   "twin_t": "ALB",
+   "seg": "lithium",
+   "entry": "2026-12-16",
+   "gap": 1.08,
+   "bought": false,
+   "why": "opened_up"
+  }
+ ],
+ "open": [
+  {
+   "twin_t": "ROK",
+   "twin": "Rockwell Automation",
+   "leader": "Mitsubishi Electric",
+   "city": "טוקיו",
+   "entry": "2026-12-22",
+   "days": 7,
+   "net_pct": -1.15
+  },
+  {
+   "twin_t": "NUE",
+   "twin": "Nucor",
+   "leader": "Baoshan Iron & Steel (China Baowu)",
+   "city": "שנגחאי",
+   "entry": "2026-12-28",
+   "days": 4,
+   "net_pct": -0.42
+  },
+  {
+   "twin_t": "FSLR",
+   "twin": "First Solar",
+   "leader": "LONGi Green Energy",
+   "city": "שנגחאי",
+   "entry": "2026-12-31",
+   "days": 1,
+   "net_pct": 0.9
+  },
+  {
+   "twin_t": "JKS",
+   "twin": "JinkoSolar",
+   "leader": "LONGi Green Energy",
+   "city": "שנגחאי",
+   "entry": "2026-12-31",
+   "days": 1,
+   "net_pct": -1.01
+  }
+ ],
+ "closed": [
+  {
+   "twin_t": "VTRS",
+   "twin": "Viatris",
+   "leader": "Sun Pharma (owns Taro)",
+   "city": "מומבאי",
+   "entry": "2026-12-16",
+   "exit": "2026-12-30",
+   "net_pct": 0.76
+  },
+  {
+   "twin_t": "MP",
+   "twin": "MP Materials",
+   "leader": "Lynas Rare Earths",
+   "city": "סידני",
+   "entry": "2026-12-10",
+   "exit": "2026-12-23",
+   "net_pct": 4.61
+  },
+  {
+   "twin_t": "GFS",
+   "twin": "GlobalFoundries",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "exit": "2026-12-15",
+   "net_pct": -10.1
+  },
+  {
+   "twin_t": "TSEM",
+   "twin": "Tower Semiconductor",
+   "leader": "TSMC",
+   "city": "טייוואן",
+   "entry": "2026-12-02",
+   "exit": "2026-12-15",
+   "net_pct": -15.3
+  },
+  {
+   "twin_t": "ACN",
+   "twin": "Accenture",
+   "leader": "Infosys",
+   "city": "מומבאי",
+   "entry": "2026-11-27",
+   "exit": "2026-12-10",
+   "net_pct": -0.16
+  },
+  {
+   "twin_t": "NUE",
+   "twin": "Nucor",
+   "leader": "Nippon Steel",
+   "city": "טוקיו",
+   "entry": "2026-11-25",
+   "exit": "2026-12-09",
+   "net_pct": 8.22
+  },
+  {
+   "twin_t": "TER",
+   "twin": "Teradyne",
+   "leader": "Advantest",
+   "city": "טוקיו",
+   "entry": "2026-11-24",
+   "exit": "2026-12-08",
+   "net_pct": -1.69
+  },
+  {
+   "twin_t": "FORM",
+   "twin": "FormFactor",
+   "leader": "Advantest",
+   "city": "טוקיו",
+   "entry": "2026-11-24",
+   "exit": "2026-12-08",
+   "net_pct": -2.42
+  }
+ ]
+}

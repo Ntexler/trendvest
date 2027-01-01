@@ -1,0 +1,29 @@
+{
+ "days_available": 713,
+ "asked": 200,
+ "answered": 200,
+ "fell_back": 0,
+ "agree_with_rules_pct": 67.5,
+ "jev_kinds": {
+  "report": 30,
+  "analyst": 4,
+  "deal": 27,
+  "regulation": 8,
+  "news": 131
+ },
+ "rules_kinds": {
+  "report": 57,
+  "analyst": 7,
+  "deal": 31,
+  "regulation": 11,
+  "news": 94
+ },
+ "median_confidence": 0.92,
+ "not_about_company_pct": 15.0,
+ "tone_matches_move_direction_pct": 74.4,
+ "latency_ms": {
+  "median": 193,
+  "max": 385
+ },
+ "note": "Agreement is not accuracy: read jev_eval.csv and mark who was right on the days they disagree."
+}
